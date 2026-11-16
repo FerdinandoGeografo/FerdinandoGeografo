@@ -1,4 +1,4 @@
-<img src="assets/hero.svg?v=8" alt="Ferdinando Geografo, Frontend Engineer. I ship Angular and React apps, build design systems, make interfaces accessible by default, and make AI agents follow my conventions. Stack: TypeScript, Angular, SCSS, React, NestJS, Express, PostgreSQL. Current focus: React, NestJS, Next.js, MongoDB, Docker." width="100%">
+<img src="assets/hero.svg?v=9" alt="Ferdinando Geografo, Frontend Engineer. I ship Angular and React apps, build design systems, make interfaces accessible by default, and make AI agents follow my conventions. Stack: TypeScript, Angular, SCSS, React, NestJS, Express, PostgreSQL, Next.js, MongoDB, Claude Code. Current focus: React, NestJS, Next.js, Claude Code." width="100%">
 
 [LinkedIn](https://www.linkedin.com/in/ferdinandogeografo/) · CV [EN](assets/Ferdinando-Geografo-CV-EN.pdf) / [IT](assets/Ferdinando-Geografo-CV-IT.pdf) · [Frontend Mentor](https://www.frontendmentor.io/profile/FerdinandoGeografo) · ferdinandogeografo@live.it
 
@@ -36,7 +36,7 @@ or Naples, my second base; open to relocating for the right role.
 
 ## Stack
 
-<img src="assets/stack.svg?v=8" alt="Stack by depth: frontend, including Leaflet; UI libraries; backend and data; tools. Levels are self-assessed." width="100%">
+<img src="assets/stack.svg?v=9" alt="Stack by depth: frontend, including Leaflet; UI libraries; backend and data; tools. Levels are self-assessed." width="100%">
 
 ---
 
@@ -75,4 +75,4 @@ Internship project: an Angular 13 frontend on a Node and Express REST API, with 
 
 ## Activity
 
-<img src="assets/activity.svg?v=8" alt="Public GitHub activity: top four languages and the last twelve months of contributions" width="100%">
+<img src="assets/activity.svg?v=9" alt="Public GitHub activity: top four technologies and the last twelve months of contributions" width="100%">
